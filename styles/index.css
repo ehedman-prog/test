@@ -97,12 +97,13 @@
   margin-top: 50px;
 }
 .hero__input {
+  border: none;
   height: 55px;
   width: 645px;
   padding: 10px;
 }
 .hero__input:hover {
-  background-color: antiquewhite;
+  background-color: ghostwhite;
 }
 .hero__search {
   width: 155px;

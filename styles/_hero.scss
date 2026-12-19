@@ -42,13 +42,14 @@
     }
 
     &__input {
+        border: none;
         height: 55px;
         width: 645px;
         padding: 10px;
     }
 
     &__input:hover {
-        background-color: antiquewhite;
+        background-color: ghostwhite;
     }
 
     &__search {
@@ -61,9 +62,9 @@
         background-color: variables.$main-color;
     }
 
-     &__search:hover{
+    &__search:hover {
         background-color: variables.$secondary-color;
-     }
+    }
 
     &__cta {
         display: flex;
