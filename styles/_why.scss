@@ -1,0 +1,52 @@
+.why {
+    background-image: url(../images/Rectangle41444.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: top;
+    min-height: 50vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+
+    &__info {
+        max-width: 700px;
+    }
+
+    &__title {
+        font-family: variables.$secondary-font;
+        font-size: 36px;
+    }
+
+    &__textblock {
+        font-family: variables.$main-font;
+        font-family: 16px;
+        letter-spacing: 2px;
+        line-height: 36px;
+    }
+
+    &__cta {
+        width: 230px;
+        height: 65px;
+        font-family: variables.$secondary-font;
+        font-size: 20px;
+        border: none;
+        color: white;
+        background-color: variables.$main-color;
+    }
+
+    &__cta:hover {
+        background-color: variables.$secondary-color;
+    }
+
+    &__pictures{
+        display: flex;
+        flex-direction: column;
+        padding: 50px;
+    }
+
+    &__picture{
+        padding-bottom: 10px;
+    }
+
+}
