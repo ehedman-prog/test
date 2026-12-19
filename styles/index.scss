@@ -1,11 +1,28 @@
 @use 'fonts';
 
 .hero {
+    background-image: url("../images/image 1.png");
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: top;
+    min-height: 100vh;
+    font-family: fonts.$main-font;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
 
     &__logo {
-        font-family: fonts.$main-font;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
     }
-    &__tagline{
-        font-family: fonts.$main-font;
+
+    &__title {
+        margin: 0;
+    }
+
+    &__tagline {
+        margin: 0;
     }
 }
