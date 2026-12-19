@@ -1,4 +1,4 @@
-.footer{
+.footer {
     background-color: variables.$background-color;
     display: flex;
     align-items: center;
@@ -7,8 +7,7 @@
     color: white;
     min-height: 271px;
 
-    &__logo{
-        color: white;
+    &__logo {
         display: flex;
         justify-content: center;
         align-items: center;
@@ -16,16 +15,13 @@
     }
 
     &__title {
+        text-decoration: none;
         font-family: variables.$main-font;
+        color: white;
         letter-spacing: 2.5px;
         font-weight: 700;
         font-size: 25px;
-        display: flex;
-        justify-content: center;
-        align-items: center;
-        flex-direction: column;
         margin: 0;
-        padding-bottom: 10px; 
     }
 
     &__tagline {
@@ -37,12 +33,18 @@
         padding-bottom: 20px;
     }
 
-    &__links{
+    &__links {
         text-decoration: none;
         color: white;
     }
 
-    &__links:hover{
+    &__links:hover {
         color: variables.$main-color;
     }
+
+    img {
+        max-width: 100%;
+        height: auto;
+    }
+
 }

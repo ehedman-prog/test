@@ -24,13 +24,13 @@
         flex-direction: column;
     }
 
-    &__box{
+    &__box {
         background-color: variables.$background-color;
         width: 525px;
         padding: 20px;
     }
 
-    &__text{
+    &__text {
         color: white;
         font-family: variables.$main-font;
         font-size: 16px;
@@ -39,14 +39,14 @@
         line-height: 26px;
     }
 
-    &__title{
+    &__title {
         color: white;
         font-family: variables.$main-font;
         font-weight: 100;
-        font-size: 20px; 
+        font-size: 20px;
     }
 
-    &__cta{
+    &__cta {
         width: 230px;
         height: 75px;
         font-family: variables.$secondary-font;
@@ -58,8 +58,13 @@
         opacity: 100%;
     }
 
-    &__cta:hover{
+    &__cta:hover {
         background-color: variables.$secondary-color;
+    }
+
+    img {
+        max-width: 100%;
+        height: auto;
     }
 
 }

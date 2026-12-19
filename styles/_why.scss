@@ -42,14 +42,19 @@
         background-color: variables.$secondary-color;
     }
 
-    &__pictures{
+    &__pictures {
         display: flex;
         flex-direction: column;
         padding: 50px;
     }
 
-    &__picture{
+    &__picture {
         padding-bottom: 10px;
+    }
+
+    img {
+        max-width: 100%;
+        height: auto;
     }
 
 }

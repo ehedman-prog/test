@@ -26,20 +26,20 @@
         line-height: 26px;
         margin-top: 90px;
         margin-bottom: 200px;
-        
+
     }
 
-    &__image{
+    &__image {
         min-height: 285px;
     }
 
-    &__text{
+    &__text {
         padding-left: 50px;
         padding-right: 25px;
         max-width: 1100px;
     }
 
-    &__name{
+    &__name {
         margin: 0;
         font-family: variables.$main-font;
         font-size: 20px;
@@ -47,7 +47,7 @@
         padding-top: 25px;
     }
 
-    &__quote{
+    &__quote {
         display: flex;
         flex-direction: row;
     }
@@ -57,12 +57,17 @@
         font-size: 40px;
     }
 
-    &__textblock{
+    &__textblock {
         margin: 0;
         font-family: variables.$main-font;
         font-weight: 100;
         font-size: 16px;
         letter-spacing: 2px;
+    }
+
+    img {
+        max-width: 100%;
+        height: auto;
     }
 
 }

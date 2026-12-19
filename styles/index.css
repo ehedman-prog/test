@@ -37,6 +37,10 @@
   color: #ff6161;
   cursor: pointer;
 }
+.menu img {
+  max-width: 100%;
+  height: auto;
+}
 
 .hero {
   background-image: url("../images/image 1.png");
@@ -151,6 +155,10 @@
 .hero__btn:hover {
   font-size: 20px;
 }
+.hero img {
+  max-width: 100%;
+  height: auto;
+}
 
 .why {
   background-image: url(../images/Rectangle41444.png);
@@ -209,6 +217,10 @@
 }
 .why__picture {
   padding-bottom: 10px;
+}
+.why img {
+  max-width: 100%;
+  height: auto;
 }
 
 .how {
@@ -285,6 +297,10 @@
   color: #ff6161;
   font-size: 75px;
 }
+.how img {
+  max-width: 100%;
+  height: auto;
+}
 
 .destinations__house {
   background-image: url("../images/Rectangle41445.png");
@@ -358,6 +374,10 @@
 }
 .destinations__cta:hover {
   background-color: #94a8ff;
+}
+.destinations img {
+  max-width: 100%;
+  height: auto;
 }
 
 .testimonials {
@@ -438,6 +458,10 @@
   font-size: 16px;
   letter-spacing: 2px;
 }
+.testimonials img {
+  max-width: 100%;
+  height: auto;
+}
 
 .footer {
   background-color: #333333;
@@ -458,7 +482,6 @@
   min-height: 271px;
 }
 .footer__logo {
-  color: white;
   display: -webkit-box;
   display: -ms-flexbox;
   display: flex;
@@ -474,25 +497,13 @@
           flex-direction: column;
 }
 .footer__title {
+  text-decoration: none;
   font-family: "josefin-sans", sans-serif;
+  color: white;
   letter-spacing: 2.5px;
   font-weight: 700;
   font-size: 25px;
-  display: -webkit-box;
-  display: -ms-flexbox;
-  display: flex;
-  -webkit-box-pack: center;
-      -ms-flex-pack: center;
-          justify-content: center;
-  -webkit-box-align: center;
-      -ms-flex-align: center;
-          align-items: center;
-  -webkit-box-orient: vertical;
-  -webkit-box-direction: normal;
-      -ms-flex-direction: column;
-          flex-direction: column;
   margin: 0;
-  padding-bottom: 10px;
 }
 .footer__tagline {
   font-family: "Aleo", serif;
@@ -508,4 +519,12 @@
 }
 .footer__links:hover {
   color: #5474FD;
+}
+.footer img {
+  max-width: 100%;
+  height: auto;
+}
+
+*:focus {
+  border: 3px solid red;
 }

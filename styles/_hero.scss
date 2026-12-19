@@ -67,7 +67,7 @@
         background-color: variables.$secondary-color;
     }
 
-    &__cta { 
+    &__cta {
         display: flex;
         justify-content: center;
         align-items: center;
@@ -85,7 +85,13 @@
         color: white;
     }
 
-    &__btn:hover{
+    &__btn:hover {
         font-size: 20px;
     }
+
+    img {
+        max-width: 100%;
+        height: auto;
+    }
+
 }
