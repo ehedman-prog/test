@@ -6,28 +6,32 @@
     font-family: variables.$secondary-font;
     color: white;
 
-   &__nav{
-   display: flex;
-   }
+    &__nav {
+        display: flex;
+    }
 
-   &__logo{
-    text-decoration: none;
-   color: white;
-   }
+    &__logo {
+        font-family: variables.$main-font;
+        font-size: 24px;
+        font-weight: 600;
+        text-decoration: none;
+        color: white;
+    }
 
-   &__logo:hover{
-    color: variables.$details-color;
-    cursor: pointer;
-   }
+    &__logo:hover {
+        color: variables.$details-color;
+        cursor: pointer;
+    }
 
-   &__item{
-   padding: 20px;
-   list-style: none;
-   }
+    &__item {
+        font-family: variables.$secondary-font;
+        padding: 20px;
+        list-style: none;
+    }
 
-   &__item:hover{
-   color: variables.$details-color;
-   cursor: pointer;
-   }
+    &__item:hover {
+        color: variables.$details-color;
+        cursor: pointer;
+    }
 
 }

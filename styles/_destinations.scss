@@ -34,6 +34,7 @@
         color: white;
         font-family: variables.$main-font;
         font-size: 16px;
+        font-weight: 100;
         letter-spacing: 2px;
         line-height: 26px;
     }
@@ -41,6 +42,7 @@
     &__title{
         color: white;
         font-family: variables.$main-font;
+        font-weight: 100;
         font-size: 20px; 
     }
 
@@ -48,6 +50,7 @@
         width: 230px;
         height: 75px;
         font-family: variables.$secondary-font;
+        font-weight: 300;
         font-size: 20px;
         border: none;
         color: white;

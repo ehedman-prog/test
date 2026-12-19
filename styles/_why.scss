@@ -16,11 +16,13 @@
     &__title {
         font-family: variables.$secondary-font;
         font-size: 36px;
+        font-weight: 400;
     }
 
     &__textblock {
         font-family: variables.$main-font;
-        font-family: 16px;
+        font-size: 16px;
+        font-weight: 100;
         letter-spacing: 2px;
         line-height: 36px;
     }
@@ -30,6 +32,7 @@
         height: 65px;
         font-family: variables.$secondary-font;
         font-size: 20px;
+        font-weight: 200;
         border: none;
         color: white;
         background-color: variables.$main-color;

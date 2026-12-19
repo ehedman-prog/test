@@ -17,6 +17,9 @@
   display: flex;
 }
 .menu__logo {
+  font-family: "josefin-sans", sans-serif;
+  font-size: 24px;
+  font-weight: 600;
   text-decoration: none;
   color: white;
 }
@@ -25,6 +28,7 @@
   cursor: pointer;
 }
 .menu__item {
+  font-family: "Aleo", serif;
   padding: 20px;
   list-style: none;
 }
@@ -142,6 +146,9 @@
   border: none;
   color: white;
 }
+.hero__btn:hover {
+  font-size: 20px;
+}
 
 .why {
   background-image: url(../images/Rectangle41444.png);
@@ -166,10 +173,12 @@
 .why__title {
   font-family: "Aleo", serif;
   font-size: 36px;
+  font-weight: 400;
 }
 .why__textblock {
   font-family: "josefin-sans", sans-serif;
-  font-family: 16px;
+  font-size: 16px;
+  font-weight: 100;
   letter-spacing: 2px;
   line-height: 36px;
 }
@@ -178,6 +187,7 @@
   height: 65px;
   font-family: "Aleo", serif;
   font-size: 20px;
+  font-weight: 200;
   border: none;
   color: white;
   background-color: #5474FD;
@@ -323,18 +333,21 @@
   color: white;
   font-family: "josefin-sans", sans-serif;
   font-size: 16px;
+  font-weight: 100;
   letter-spacing: 2px;
   line-height: 26px;
 }
 .destinations__title {
   color: white;
   font-family: "josefin-sans", sans-serif;
+  font-weight: 100;
   font-size: 20px;
 }
 .destinations__cta {
   width: 230px;
   height: 75px;
   font-family: "Aleo", serif;
+  font-weight: 300;
   font-size: 20px;
   border: none;
   color: white;
@@ -369,6 +382,7 @@
 .testimonials__title {
   font-family: "Aleo", serif;
   font-size: 36px;
+  font-weight: 400;
 }
 .testimonials__info {
   display: -webkit-box;
@@ -381,8 +395,14 @@
       -ms-flex-align: center;
           align-items: center;
   background-color: #333333;
+  max-width: 1110px;
+  height: 285px;
+  line-height: 26px;
   margin-top: 90px;
   margin-bottom: 200px;
+}
+.testimonials__image {
+  min-height: 285px;
 }
 .testimonials__text {
   padding-left: 50px;
@@ -390,8 +410,11 @@
   max-width: 1100px;
 }
 .testimonials__name {
+  margin: 0;
   font-family: "josefin-sans", sans-serif;
   font-size: 20px;
+  font-weight: 100;
+  padding-top: 25px;
 }
 .testimonials__quote {
   display: -webkit-box;
@@ -407,7 +430,9 @@
   font-size: 40px;
 }
 .testimonials__textblock {
+  margin: 0;
   font-family: "josefin-sans", sans-serif;
+  font-weight: 100;
   font-size: 16px;
   letter-spacing: 2px;
 }
