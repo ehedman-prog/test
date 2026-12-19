@@ -28,6 +28,7 @@
         margin: 0;
         font-weight: 700;
         font-size: 48px;
+        letter-spacing: 5px;
     }
 
     &__tagline {
@@ -49,7 +50,7 @@
     }
 
     &__input:hover {
-        background-color: ghostwhite;
+        background-color: lightyellow;
     }
 
     &__search {

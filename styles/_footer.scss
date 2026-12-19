@@ -4,12 +4,10 @@
     align-items: center;
     justify-content: center;
     flex-direction: column;
-    font-family: variables.$secondary-font;
     color: white;
     min-height: 271px;
 
     &__logo{
-        font-family: variables.$main-font;
         color: white;
         display: flex;
         justify-content: center;
@@ -18,21 +16,24 @@
     }
 
     &__title {
+        font-family: variables.$main-font;
+        letter-spacing: 2.5px;
+        font-weight: 700;
+        font-size: 25px;
         display: flex;
         justify-content: center;
         align-items: center;
         flex-direction: column;
         margin: 0;
-        font-weight: 700;
-        font-size: 25px;
-        padding-bottom: 10px;
+        padding-bottom: 10px; 
     }
 
     &__tagline {
-        margin: 0;
-        font-weight: 100;
+        font-family: variables.$secondary-font;
         font-size: 16px;
-        letter-spacing: 7px;
+        font-weight: 300;
+        letter-spacing: 1.5px;
+        margin: 0;
         padding-bottom: 20px;
     }
 
