@@ -243,7 +243,7 @@
   background-color: #333333;
   color: white;
   font-family: "Aleo", serif;
-  font-size: 36px;
+  font-size: 25px;
   min-height: 340px;
   display: -webkit-box;
   display: -ms-flexbox;
@@ -254,6 +254,8 @@
   -webkit-box-align: center;
       -ms-flex-align: center;
           align-items: center;
+  -ms-flex-wrap: wrap;
+      flex-wrap: wrap;
 }
 .how__search {
   display: -webkit-box;
@@ -302,16 +304,16 @@
 }
 .how__arch {
   margin-bottom: 200px;
-  width: 400px;
+  width: 200px;
 }
 .how .fa-magnifying-glass,
 .how .fa-thumbs-up {
   color: #5474FD;
-  font-size: 75px;
+  font-size: 25px;
 }
 .how .fa-circle-check {
   color: #ff6161;
-  font-size: 75px;
+  font-size: 25px;
 }
 
 .destinations__house {

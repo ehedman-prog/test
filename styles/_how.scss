@@ -2,11 +2,12 @@
     background-color: variables.$background-color;
     color: white;
     font-family: variables.$secondary-font;
-    font-size: 36px;
+    font-size: 25px;
     min-height: 340px;
     display: flex;
     justify-content: space-evenly;
     align-items: center;
+    flex-wrap: wrap; 
 
     &__search {
         display: flex;
@@ -31,17 +32,17 @@
 
     &__arch {
         margin-bottom: 200px;
-        width: 400px;
+        width: 200px;
     }
 
     .fa-magnifying-glass,
     .fa-thumbs-up {
         color: variables.$main-color;
-        font-size: 75px;
+        font-size: 25px;
     }
 
     .fa-circle-check {
         color: variables.$details-color;
-        font-size: 75px;
+        font-size: 25px;
     }
 }
