@@ -86,6 +86,10 @@
   -webkit-box-direction: normal;
       -ms-flex-direction: column;
           flex-direction: column;
+  display: flex;
+  -ms-flex-wrap: wrap;
+      flex-wrap: wrap;
+  width: 100%;
 }
 .hero__title {
   margin: 0;
@@ -119,7 +123,6 @@
   border: none;
   height: 55px;
   width: 100%;
-  max-width: 645px;
   padding: 10px;
 }
 .hero__input:hover {
@@ -127,7 +130,7 @@
 }
 .hero__search {
   width: 155px;
-  height: 75px;
+  height: 55px;
   font-family: "Aleo", serif;
   font-size: 20px;
   border: none;

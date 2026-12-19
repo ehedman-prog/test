@@ -22,6 +22,9 @@
         justify-content: center;
         align-items: center;
         flex-direction: column;
+        display: flex;
+        flex-wrap: wrap;
+        width: 100%;
     }
 
     &__title {
@@ -55,7 +58,6 @@
         border: none;
         height: 55px;
         width: 100%;
-        max-width: 645px;
         padding: 10px;
     }
 
@@ -65,7 +67,7 @@
 
     &__search {
         width: 155px;
-        height: 75px;
+        height: 55px;
         font-family: variables.$secondary-font;
         font-size: 20px;
         border: none;
