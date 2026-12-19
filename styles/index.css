@@ -37,10 +37,6 @@
   color: #ff6161;
   cursor: pointer;
 }
-.menu img {
-  max-width: 100%;
-  height: auto;
-}
 
 .hero {
   background-image: url("../images/image 1.png");
@@ -106,10 +102,24 @@
 .hero__searchbar {
   margin-top: 50px;
 }
+.hero__form {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -ms-flex-wrap: wrap;
+      flex-wrap: wrap;
+  width: 100%;
+  max-width: 645px;
+}
 .hero__input {
+  -webkit-box-flex: 1;
+      -ms-flex: 1;
+          flex: 1;
+  min-width: 0;
   border: none;
   height: 55px;
-  width: 645px;
+  width: 100%;
+  max-width: 645px;
   padding: 10px;
 }
 .hero__input:hover {
@@ -154,10 +164,6 @@
 }
 .hero__btn:hover {
   font-size: 20px;
-}
-.hero img {
-  max-width: 100%;
-  height: auto;
 }
 
 .why {
@@ -217,10 +223,6 @@
 }
 .why__picture {
   padding-bottom: 10px;
-}
-.why img {
-  max-width: 100%;
-  height: auto;
 }
 
 .how {
@@ -297,10 +299,6 @@
   color: #ff6161;
   font-size: 75px;
 }
-.how img {
-  max-width: 100%;
-  height: auto;
-}
 
 .destinations__house {
   background-image: url("../images/Rectangle41445.png");
@@ -374,10 +372,6 @@
 }
 .destinations__cta:hover {
   background-color: #94a8ff;
-}
-.destinations img {
-  max-width: 100%;
-  height: auto;
 }
 
 .testimonials {
@@ -458,10 +452,6 @@
   font-size: 16px;
   letter-spacing: 2px;
 }
-.testimonials img {
-  max-width: 100%;
-  height: auto;
-}
 
 .footer {
   background-color: #333333;
@@ -520,7 +510,8 @@
 .footer__links:hover {
   color: #5474FD;
 }
-.footer img {
+
+img {
   max-width: 100%;
   height: auto;
 }

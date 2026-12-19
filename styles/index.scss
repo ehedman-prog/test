@@ -8,6 +8,11 @@
 @import 'testimonials';
 @import 'footer';
 
+img {
+        max-width: 100%;
+        height: auto;
+    }
+
 *:focus{
         border: 3px solid red;
     }
