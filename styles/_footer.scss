@@ -1,0 +1,47 @@
+.footer{
+    background-color: variables.$background-color;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    font-family: variables.$secondary-font;
+    color: white;
+    min-height: 271px;
+
+    &__logo{
+        font-family: variables.$main-font;
+        color: white;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+    }
+
+    &__title {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        margin: 0;
+        font-weight: 700;
+        font-size: 25px;
+        padding-bottom: 10px;
+    }
+
+    &__tagline {
+        margin: 0;
+        font-weight: 100;
+        font-size: 16px;
+        letter-spacing: 7px;
+        padding-bottom: 20px;
+    }
+
+    &__links{
+        text-decoration: none;
+        color: white;
+    }
+
+    &__links:hover{
+        color: variables.$main-color;
+    }
+}

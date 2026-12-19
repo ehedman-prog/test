@@ -381,6 +381,7 @@
           align-items: center;
   background-color: #333333;
   margin-top: 90px;
+  margin-bottom: 200px;
 }
 .testimonials__text {
   padding-left: 50px;
@@ -408,4 +409,74 @@
   font-family: "josefin-sans", sans-serif;
   font-size: 16px;
   letter-spacing: 2px;
+}
+
+.footer {
+  background-color: #333333;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: column;
+          flex-direction: column;
+  font-family: "Aleo", serif;
+  color: white;
+  min-height: 271px;
+}
+.footer__logo {
+  font-family: "josefin-sans", sans-serif;
+  color: white;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: column;
+          flex-direction: column;
+}
+.footer__title {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: column;
+          flex-direction: column;
+  margin: 0;
+  font-weight: 700;
+  font-size: 25px;
+  padding-bottom: 10px;
+}
+.footer__tagline {
+  margin: 0;
+  font-weight: 100;
+  font-size: 16px;
+  letter-spacing: 7px;
+  padding-bottom: 20px;
+}
+.footer__links {
+  text-decoration: none;
+  color: white;
+}
+.footer__links:hover {
+  color: #5474FD;
 }
