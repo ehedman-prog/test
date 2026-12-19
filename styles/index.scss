@@ -1,2 +1,11 @@
-@use 'fonts'
+@use 'fonts';
 
+.hero {
+
+    &__logo {
+        font-family: fonts.$main-font;
+    }
+    &__tagline{
+        font-family: fonts.$main-font;
+    }
+}

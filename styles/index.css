@@ -11,3 +11,10 @@
   font-weight: 300;
   font-style: normal;
 }
+
+.hero__logo {
+  font-family: "josefin-sans", sans-serif;
+}
+.hero__tagline {
+  font-family: "josefin-sans", sans-serif;
+}
