@@ -191,10 +191,14 @@
   -webkit-box-align: center;
       -ms-flex-align: center;
           align-items: center;
+  -ms-flex-wrap: wrap;
+      flex-wrap: wrap;
+  gap: 20px;
   color: white;
 }
 .why__info {
   max-width: 700px;
+  padding-left: 20px;
 }
 .why__title {
   font-family: "Aleo", serif;
