@@ -9,10 +9,14 @@
 @import 'footer';
 
 img {
-        max-width: 100%;
-        height: auto;
-    }
+    max-width: 100%;
+    height: auto;
+}
 
-*:focus{
-        border: 3px solid red;
-    }
+*:focus {
+    border: 3px solid red;
+}
+
+* {
+    box-sizing: border-box;
+}

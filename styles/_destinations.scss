@@ -26,7 +26,7 @@
 
     &__box {
         background-color: variables.$background-color;
-        width: 525px;
+        max-width: 525px;
         padding: 20px;
     }
 
@@ -50,7 +50,7 @@
         width: 230px;
         height: 75px;
         font-family: variables.$secondary-font;
-        font-weight: 3 00;
+        font-weight: 300;
         font-size: 20px;
         border: none;
         color: white;
