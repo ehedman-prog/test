@@ -1,0 +1,85 @@
+.hero {
+    background-image: url("../images/image 1.png");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: top;
+    min-height: 50vh;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+
+    &__content {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+    }
+
+    &__logo {
+        font-family: variables.$main-font;
+        color: white;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+    }
+
+    &__title {
+        margin: 0;
+        font-weight: 700;
+        font-size: 48px;
+    }
+
+    &__tagline {
+        margin: 0;
+        font-weight: 100;
+        font-size: 22px;
+        letter-spacing: 7px;
+    }
+
+    &__searchbar {
+        margin-top: 50px;
+    }
+
+    &__input {
+        height: 55px;
+        width: 645px;
+        padding: 10px;
+    }
+
+    &__input:hover {
+        background-color: antiquewhite;
+    }
+
+    &__search {
+        width: 155px;
+        height: 75px;
+        font-family: variables.$secondary-font;
+        font-size: 20px;
+        border: none;
+        color: white;
+        background-color: variables.$main-color;
+    }
+
+     &__search:hover{
+        background-color: variables.$secondary-color;
+     }
+
+    &__cta {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        color: white;
+    }
+
+    &__btn {
+        margin-top: 107px;
+        font-family: variables.$main-font;
+        font-size: 14px;
+        letter-spacing: 3px;
+        background: none;
+        border: none;
+        color: white;
+    }
+}
