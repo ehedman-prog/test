@@ -3,11 +3,14 @@
     display: flex;
     justify-content: space-around;
     align-items: center;
+    flex-wrap: wrap;
     font-family: variables.$secondary-font;
     color: white;
 
     &__nav {
         display: flex;
+        justify-content: center;
+        flex-wrap: wrap; 
     }
 
     &__logo {
