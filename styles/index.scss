@@ -39,7 +39,40 @@
         letter-spacing:7px;
     }
 
+    &__searchbar{
+        margin-top: 50px;
+    }
+
+    &__input{
+        height: 55px;
+        width: 645px;
+        padding: 10px;
+    }
+
+    &__search{
+        width: 155px;
+        height: 75px;
+        font-size: 20px;
+        border: none;
+        color: white;
+        background-color: #5474FD;
+    }
+
     &__cta{
-        width: 108px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        color: white;
+    }
+
+    &__btn{
+        margin-top: 107px;
+        font-family: fonts.$main-font;
+        font-size: 14px;
+        letter-spacing: 3px;
+        background: none;
+        border: none;
+        color: white;
     }
 }
