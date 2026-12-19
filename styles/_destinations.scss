@@ -1,0 +1,62 @@
+.destinations {
+
+    &__house {
+        background-image: url("../images/Rectangle41445.png");
+        background-size: cover;
+        background-repeat: no-repeat;
+        background-position: top;
+        min-height: 50vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+    }
+
+    &__spain {
+        background-image: url("../images/Rectangle4.png");
+        background-size: cover;
+        background-repeat: no-repeat;
+        background-position: top;
+        min-height: 50vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+    }
+
+    &__box{
+        background-color: variables.$background-color;
+        width: 525px;
+        padding: 20px;
+    }
+
+    &__text{
+        color: white;
+        font-family: variables.$main-font;
+        font-size: 16px;
+        letter-spacing: 2px;
+        line-height: 26px;
+    }
+
+    &__title{
+        color: white;
+        font-family: variables.$main-font;
+        font-size: 20px; 
+    }
+
+    &__cta{
+        width: 230px;
+        height: 75px;
+        font-family: variables.$secondary-font;
+        font-size: 20px;
+        border: none;
+        color: white;
+        background-color: variables.$main-color;
+        opacity: 100%;
+    }
+
+    &__cta:hover{
+        background-color: variables.$secondary-color;
+    }
+
+}
