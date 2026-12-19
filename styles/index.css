@@ -343,3 +343,69 @@
 .destinations__cta:hover {
   background-color: #94a8ff;
 }
+
+.testimonials {
+  background-image: url("../images/Rectangle5.png");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: top;
+  min-height: 50vh;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: column;
+          flex-direction: column;
+  color: white;
+}
+.testimonials__title {
+  font-family: "Aleo", serif;
+  font-size: 36px;
+}
+.testimonials__info {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  background-color: #333333;
+  margin-top: 90px;
+}
+.testimonials__text {
+  padding-left: 50px;
+  padding-right: 25px;
+  max-width: 1100px;
+}
+.testimonials__name {
+  font-family: "josefin-sans", sans-serif;
+  font-size: 20px;
+}
+.testimonials__quote {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: horizontal;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: row;
+          flex-direction: row;
+}
+.testimonials .fa-quote-left {
+  color: #5474FD;
+  font-size: 40px;
+}
+.testimonials__textblock {
+  font-family: "josefin-sans", sans-serif;
+  font-size: 16px;
+  letter-spacing: 2px;
+}

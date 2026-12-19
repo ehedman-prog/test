@@ -1,0 +1,54 @@
+.testimonials {
+    background-image: url("../images/Rectangle5.png");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: top;
+    min-height: 50vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    color: white;
+
+    &__title {
+        font-family: variables.$secondary-font;
+        font-size: 36px;
+
+    }
+
+    &__info {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background-color: variables.$background-color;
+        margin-top: 90px;
+    }
+
+    &__text{
+        padding-left: 50px;
+        padding-right: 25px;
+        max-width: 1100px;
+    }
+
+    &__name{
+        font-family: variables.$main-font;
+        font-size: 20px;
+    }
+
+    &__quote{
+        display: flex;
+        flex-direction: row;
+    }
+
+    .fa-quote-left {
+        color: variables.$main-color;
+        font-size: 40px;
+    }
+
+    &__textblock{
+        font-family: variables.$main-font;
+        font-size: 16px;
+        letter-spacing: 2px;
+    }
+
+}
